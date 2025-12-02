@@ -1,0 +1,22 @@
+# Build outputs
+bin/
+obj/
+*.exe
+*.pdb
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Large files
+Projects/*.zip
+*.zip
+
+# Packages
+packages/
+
+# Temporary files
+*.tmp
+*.temp
